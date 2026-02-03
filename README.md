@@ -33,9 +33,8 @@ This project demonstrates a complete three-stage data pipeline for turning raw, 
 To run this project locally, ensure you have Python 3.9+ installed and follow these steps.
 
 ### 1. Clone the Repository
-
 ```sh
-git clone [https://github.com/your-username/Vahan-Analysis.git](https://github.com/your-username/Vahan-Analysis.git)
+git clone https://github.com/AwasarkarSahil/Vahan-Analysis.git
 cd Vahan-Analysis
 ```
 
